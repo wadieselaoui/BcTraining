@@ -82,6 +82,20 @@ table 50106 "EcoParticipation Line Link"
             TableRelation = "Gen. Product Posting Group".Code;
             DataClassification = ToBeClassified;
         }
+        // 🆕 Champ pour verrouiller (griser) la ligne d’éco-participation
+        field(12; "Blocked"; Boolean)
+        {
+            Caption = 'Verrouillé';
+            DataClassification = ToBeClassified;
+        }
+
+        // 🆕 Champ pour gérer la TVA dédiée (copie du code groupe TVA de l'article principal)
+        field(13; "VAT Prod. Posting Group"; Code[20])
+        {
+            Caption = 'Groupe TVA Produit';
+            TableRelation = "VAT Product Posting Group".Code;
+            DataClassification = ToBeClassified;
+        }
 
     }
 
