@@ -1,7 +1,7 @@
 table 50100 "EcoParticipation Rates"
 {
     Caption = 'Barèmes eco-participation';
-    DataClassification = ToBeClassified; // À ajuster selon classification
+    DataClassification = ToBeClassified;
 
     fields
     {
@@ -26,9 +26,9 @@ table 50100 "EcoParticipation Rates"
             TableRelation = "Unit of Measure"."Code";
             DataClassification = ToBeClassified;
         }
-        field(5; "Unit Price Excl. VAT"; Decimal)
+        field(5; "Unit Price Excl"; Decimal)
         {
-            Caption = 'Prix unitaire HT DS';
+            Caption = 'Prix unitaire HT';
             DataClassification = ToBeClassified;
             DecimalPlaces = 0 : 4; // Ajuste la précision comme nécessaire
         }

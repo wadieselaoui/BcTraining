@@ -82,6 +82,7 @@ table 50106 "EcoParticipation Line Link"
             TableRelation = "Gen. Product Posting Group".Code;
             DataClassification = ToBeClassified;
         }
+
     }
 
     keys
@@ -91,4 +92,17 @@ table 50106 "EcoParticipation Line Link"
             Clustered = true;
         }
     }
+    trigger OnInsert()
+    var
+        EcoParticipationMgt: Codeunit "EcoParticipation Mgt";
+    begin
+        EcoParticipationMgt.CreateEcoParticipationLines(Rec);
+    end;
+
+    trigger OnModify()
+    var
+        EcoParticipationMgt: Codeunit "EcoParticipation Mgt";
+    begin
+        EcoParticipationMgt.CreateEcoParticipationLines(Rec);
+    end;
 }

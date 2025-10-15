@@ -45,7 +45,6 @@ codeunit 50100 "EcoParticipation Mgt"
     var
         EcoItemLink: Record "EcoParticipation Item Link";
         EcoRate: Record "EcoParticipation Rates";
-        EcoCode: Record "EcoParticipation Codes"; // table 2
         NewLine: Record "EcoParticipation Line Link";
         NextLineNo: Integer;
     begin
@@ -64,32 +63,27 @@ codeunit 50100 "EcoParticipation Mgt"
                 NewLine.Quantity := DocumentLine.Quantity;
                 NewLine."Unit of Measure Code" := DocumentLine."Unit of Measure Code";
 
-                // 🔹 Informations EcoParticipation depuis la table 6
                 NewLine."EcoParticipation Code" := EcoItemLink."EcoParticipation Code";
                 NewLine.Coefficient := EcoItemLink."Unit Coefficient";
 
-                // 🔹 Prix unitaire depuis la table 1 (Barèmes)
+                // Récupérer le groupe compta. produit depuis la table 6
+                NewLine."Product Posting Group Code" := EcoItemLink."Product Posting Group Code";
+
                 EcoRate.SetRange("EcoParticipation Code", NewLine."EcoParticipation Code");
                 if EcoRate.FindLast() then
                     NewLine."Unit Price" := EcoRate."Unit Price Excl"
                 else
                     NewLine."Unit Price" := 0;
 
-                // 🔹 Groupe compta produit depuis la table 2
-                if EcoCode.Get(NewLine."EcoParticipation Code") then
-                    NewLine."Product Posting Group Code" := EcoCode."Product Posting Group Code"
-                else
-                    NewLine."Product Posting Group Code" := '';
-
-                // 🔹 Calcul du montant
                 UpdateEcoParticipationAmount(NewLine);
 
-                // 🔹 Insertion de la ligne complète
                 NewLine.Insert();
 
             until EcoItemLink.Next() = 0;
         end;
     end;
+
+    // Ta procédure UpdateEcoParticipationAmount existante
 
 }
 

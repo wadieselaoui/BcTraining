@@ -26,6 +26,12 @@ table 50105 "EcoParticipation Item Link"
             DataClassification = ToBeClassified;
             DecimalPlaces = 0 : 4;
         }
+        field(5; "Product Posting Group Code"; Code[20])
+        {
+            Caption = 'Code groupes compta. produit';
+            TableRelation = "Gen. Product Posting Group".Code;
+            DataClassification = ToBeClassified;
+        }
     }
 
     keys

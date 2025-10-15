@@ -30,12 +30,15 @@ table 50101 "EcoParticipation Codes"
             Caption = 'Eco-organisme';
             DataClassification = ToBeClassified;
         }
+
+        // 🆕 Champ ajouté pour le Lot 2 :
         field(6; "Product Posting Group Code"; Code[20])
         {
             Caption = 'Code groupes compta. produit';
             TableRelation = "Gen. Product Posting Group".Code;
             DataClassification = ToBeClassified;
         }
+
     }
 
     keys
