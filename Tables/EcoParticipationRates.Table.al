@@ -1,36 +1,30 @@
 table 50100 "EcoParticipation Rates"
 {
-    Caption = 'Barèmes eco-participation';
-    DataClassification = ToBeClassified;
+    Caption = 'Eco-participation scales', Comment = 'FRA="Barèmes eco-participation"';
 
     fields
     {
         field(1; "Start Date"; Date)
         {
-            Caption = 'Date début';
-            DataClassification = ToBeClassified;
+            Caption = 'Start date', Comment = 'FRA="Date début"';
         }
         field(2; "EcoParticipation Code"; Code[20])
         {
-            Caption = 'Code eco-participation';
-            DataClassification = ToBeClassified;
+            Caption = 'Eco-participation code', Comment = 'FRA="Code eco-participation"';
         }
         field(3; "Description"; Text[100])
         {
-            Caption = 'Description';
-            DataClassification = ToBeClassified;
+            Caption = 'Description', Comment = 'FRA="Description"';
         }
         field(4; "Unit of Measure Code"; Code[10])
         {
-            Caption = 'Unité';
+            Caption = 'Unité', Comment = 'FRA="Unit"';
             TableRelation = "Unit of Measure"."Code";
-            DataClassification = ToBeClassified;
         }
-        field(5; "Unit Price Excl"; Decimal)
+        field(5; "Unit Price Excl. VAT"; Decimal)
         {
-            Caption = 'Prix unitaire HT';
-            DataClassification = ToBeClassified;
-            DecimalPlaces = 0 : 4; // Ajuste la précision comme nécessaire
+            Caption = 'Unit price HT', Comment = 'FRA="Prix unitaire HT"';
+            DecimalPlaces = 0 : 4;
         }
     }
 

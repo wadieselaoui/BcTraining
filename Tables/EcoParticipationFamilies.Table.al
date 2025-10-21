@@ -1,24 +1,20 @@
 table 50104 "EcoParticipation Families"
 {
     Caption = 'Familles eco-participation';
-    DataClassification = ToBeClassified;
 
     fields
     {
         field(1; "Eco Tax Type"; Code[20])
         {
-            Caption = 'Type eco taxe';
-            DataClassification = ToBeClassified;
+            Caption = 'Eco tax type', Comment = 'FRA="Type eco taxe"';
         }
         field(2; "Code"; Code[20])
         {
-            Caption = 'Code';
-            DataClassification = ToBeClassified;
+            Caption = 'Code', Comment = 'FRA="Code"';
         }
         field(3; "Description"; Text[100])
         {
-            Caption = 'Description';
-            DataClassification = ToBeClassified;
+            Caption = 'Description', Comment = 'FRA="Description"';
         }
     }
 

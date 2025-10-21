@@ -4,25 +4,14 @@ tableextension 50100 SalesLineExt extends "Sales Line"
     {
         field(50100; "Blocked"; Boolean)
         {
-            Caption = 'Verrouillé';
-            DataClassification = ToBeClassified;
+            Caption = 'Locked', Comment = 'FRA="Verrouillé"';
         }
 
-        modify("No.")
-        {
-            trigger OnAfterValidate()
-            var
-                EcoPostingMgt: Codeunit "EcoParticipation Posting Mgt";
-            begin
-                if (Rec.Type = Rec.Type::Item) and (Rec."No." <> '') then
-                    EcoPostingMgt.AddEcoParticipationLines(Rec);
-            end;
-        }
     }
 
     trigger OnAfterInsert()
     var
-        EcoMgt: Codeunit "EcoParticipation Posting Mgt";
+        EcoMgt: Codeunit "EcoParticipation Mgt";
         SalesHeader: Record "Sales Header";
     begin
         SalesHeader.Get(Rec."Document Type", Rec."Document No.");
@@ -31,7 +20,7 @@ tableextension 50100 SalesLineExt extends "Sales Line"
 
     trigger OnAfterDelete()
     var
-        EcoMgt: Codeunit "EcoParticipation Posting Mgt";
+        EcoMgt: Codeunit "EcoParticipation Mgt";
         SalesHeader: Record "Sales Header";
     begin
         SalesHeader.Get(Rec."Document Type", Rec."Document No.");

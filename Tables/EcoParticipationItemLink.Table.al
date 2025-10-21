@@ -1,36 +1,30 @@
 table 50105 "EcoParticipation Item Link"
 {
-    Caption = 'Eco-participation lien article';
-    DataClassification = ToBeClassified;
+    Caption = 'Eco-participation article link', Comment = 'FRA="Eco-participation lien article"';
 
     fields
     {
         field(1; "EcoParticipation Type"; Code[20])
         {
-            Caption = 'Type eco-participation';
-            DataClassification = ToBeClassified;
+            Caption = 'Eco-participation type', Comment = 'FRA="Type eco-participation"';
         }
         field(2; "Item No."; Code[20])
         {
-            Caption = 'N° article';
-            DataClassification = ToBeClassified;
+            Caption = 'Item No.', Comment = 'FRA="N° article"';
         }
         field(3; "EcoParticipation Code"; Code[20])
         {
-            Caption = 'Code eco-participation';
-            DataClassification = ToBeClassified;
+            Caption = 'Eco-participation code', Comment = 'FRA="Code eco-participation"';
         }
         field(4; "Unit Coefficient"; Decimal)
         {
-            Caption = 'Coefficient unité';
-            DataClassification = ToBeClassified;
+            Caption = 'Unit coefficient', Comment = 'FRA="Coefficient unité"';
             DecimalPlaces = 0 : 4;
         }
         field(5; "Product Posting Group Code"; Code[20])
         {
-            Caption = 'Code groupes compta. produit';
+            Caption = 'Product accounting group code', Comment = 'FRA="Code groupes compta. produit"';
             TableRelation = "Gen. Product Posting Group".Code;
-            DataClassification = ToBeClassified;
         }
     }
 

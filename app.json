@@ -2,7 +2,7 @@
   "id": "3b50bba8-0207-4851-871b-70ae4601ce08",
   "name": "EcoParticipation",
   "publisher": "Default Publisher",
-  "version": "1.0.0.0",
+  "version": "1.0.0.1",
   "brief": "",
   "description": "",
   "privacyStatement": "",
@@ -27,6 +27,7 @@
   },
   "runtime": "15.0",
   "features": [
-    "NoImplicitWith"
+    "NoImplicitWith",
+    "TranslationFile"
   ]
 }

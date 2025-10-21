@@ -4,7 +4,7 @@ tableextension 50101 SalesHeaderExt extends "Sales Header"
     {
         field(50100; "Total Eco-Participation"; Decimal)
         {
-            Caption = 'Total éco-participation';
+            Caption = 'Total eco-participation', Comment = 'FRA="Total éco-participation"';
             DataClassification = ToBeClassified;
             DecimalPlaces = 0 : 4;
         }
