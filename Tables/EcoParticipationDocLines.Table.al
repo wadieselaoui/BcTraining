@@ -1,10 +1,10 @@
-table 50106 "EcoParticipation Line Link"
+table 50206 "EcoParticipation Line Link"
 {
     Caption = 'Eco-participation lien ligne';
 
     fields
     {
-        field(1; "Document Type"; Enum "Document Type Enum")
+        field(1; "Document Type"; Enum "Eco Participation Document Type")
         {
             Caption = 'Document type', Comment = 'FRA="Type document"';
         }

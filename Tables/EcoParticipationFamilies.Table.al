@@ -1,4 +1,4 @@
-table 50104 "EcoParticipation Families"
+table 50204 "EcoParticipation Families"
 {
     Caption = 'Familles eco-participation';
 

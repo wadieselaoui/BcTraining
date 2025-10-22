@@ -1,4 +1,4 @@
-table 50152 "Eco Organizations"
+table 50252 "Eco Organizations"
 {
     Caption = 'Eco-Organisations', Comment = 'FRA="Eco-Organisation"';
 

@@ -1,26 +1,26 @@
-enum 50100 "Document Type Enum"
+enum 50200 "Eco Participation Document Type"
 {
     Extensible = true;
-    Caption = 'Type de document';
+    Caption = 'Eco Participation Document Type', Comment = 'FRA="Type de document éco-participation"';
 
     value(0; "Purchase Order")
     {
-        Caption = 'Commande d''achat';
+        Caption = 'Purchase Order', Comment = 'FRA="Commande d''achat"';
     }
-    value(1; "Quote")
+    value(1; "Purchase Quote")
     {
-        Caption = 'Devis';
+        Caption = 'Purchase Quote', Comment = 'FRA="Devis"';
     }
     value(2; "Sales Order")
     {
-        Caption = 'Commande de vente';
+        Caption = 'Sales Order', Comment = 'FRA="Commande de vente"';
     }
     value(3; "Sales Invoice")
     {
-        Caption = 'Facture de vente';
+        Caption = 'Sales Invoice', Comment = 'FRA="Facture de vente"';
     }
-    value(4; "Credit Memo")
+    value(4; "Sales Credit Memo")
     {
-        Caption = 'Avoir';
+        Caption = 'Sales Credit Memo', Comment = 'FRA="Avoir"';
     }
 }

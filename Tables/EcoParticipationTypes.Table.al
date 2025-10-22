@@ -1,4 +1,4 @@
-table 50103 "EcoParticipation Types"
+table 50203 "EcoParticipation Types"
 {
     Caption = 'Eco-participation types', Comment = 'FRA="Types eco-participation"';
 

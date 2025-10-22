@@ -1,4 +1,4 @@
-table 50100 "EcoParticipation Rates"
+table 50212 "EcoParticipation Rates"
 {
     Caption = 'Eco-participation scales', Comment = 'FRA="Barèmes eco-participation"';
 

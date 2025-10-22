@@ -1,4 +1,4 @@
-table 50105 "EcoParticipation Item Link"
+table 50205 "EcoParticipation Item Link"
 {
     Caption = 'Eco-participation article link', Comment = 'FRA="Eco-participation lien article"';
 

@@ -1,4 +1,4 @@
-codeunit 50100 "EcoParticipation Mgt"
+codeunit 50234 "EcoParticipation Mgt"
 {
     procedure AddEcoParticipationLines(var SalesLine: Record "Sales Line")
     var

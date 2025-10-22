@@ -1,4 +1,4 @@
-tableextension 50100 SalesLineExt extends "Sales Line"
+tableextension 50200 SalesLineExt extends "Sales Line"
 {
     fields
     {

@@ -1,0 +1,513 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:oasis:names:tc:xliff:document:1.2 xliff-core-1.2-transitional.xsd">
+  <file datatype="xml" source-language="en-US" target-language="it-IT" original="EcoParticipation">
+    <body>
+      <group id="body">
+        <trans-unit id="Table 2809710132 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Eco-Participation Clause</source>
+          <target>Clausola di Eco-Partecipazione</target>
+          <note from="Developer" annotates="general" priority="2">FRA="Clause éco-participation"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Clause Eco-Participation - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2809710132 - Field 3004954119 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Eco-participation Code</source>
+          <target>Codice di eco-partecipazione</target>
+          <note from="Developer" annotates="general" priority="2">FRA="Code éco-participation"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Clause Eco-Participation - Field Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2809710132 - Field 3461834954 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Description</source>
+          <target>Descrizione</target>
+          <note from="Developer" annotates="general" priority="2">FRA="Description"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Clause Eco-Participation - Field Description - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2809710132 - Field 723526737 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Line Description</source>
+          <target>Descrizione della linea</target>
+          <note from="Developer" annotates="general" priority="2">FRA="Description de ligne de document"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Clause Eco-Participation - Field Description Line Document - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2809710132 - Field 1695962284 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Eco-participation Type</source>
+          <target>Tipo di eco-partecipazione</target>
+          <note from="Developer" annotates="general" priority="2">FRA="Type éco-participation"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Clause Eco-Participation - Field Type Eco Participation - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3456582318 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Eco-Participation Clause Translation</source>
+          <target>Traduzione della Clausola di Eco-Partecipazione</target>
+          <note from="Developer" annotates="general" priority="2">FRA="Traduction des clauses éco-participation"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Clause Eco-Participation Trans - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3456582318 - Field 3004954119 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Clause Code</source>
+          <target>Codice della Clausola</target>
+          <note from="Developer" annotates="general" priority="2">FRA="Code de clause"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Clause Eco-Participation Trans - Field Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3456582318 - Field 3461834954 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Translation Description</source>
+          <target>Descrizione della traduzione</target>
+          <note from="Developer" annotates="general" priority="2">FRA="Description traduite"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Clause Eco-Participation Trans - Field Description - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3456582318 - Field 2273653569 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Language Code</source>
+          <target>Codice Lingua</target>
+          <note from="Developer" annotates="general" priority="2">FRA="Code langue"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Clause Eco-Participation Trans - Field Language Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3456582318 - Field 3063280785 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Document Type</source>
+          <target>Tipo di documento</target>
+          <note from="Developer" annotates="general" priority="2">FRA="Type de document"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Clause Eco-Participation Trans - Field Type Document - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 333801096 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Eco-Participation Clause per Document Type</source>
+          <target>Clausola di Eco-Partecipazione per Tipo di Documento</target>
+          <note from="Developer" annotates="general" priority="2">FRA="Clause éco-participation par type de document"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Clause Eco-Participation TypeD - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 333801096 - Field 3004954119 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Clause Code</source>
+          <target>Codice della Clausola</target>
+          <note from="Developer" annotates="general" priority="2">FRA="Code de clause"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Clause Eco-Participation TypeD - Field Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 333801096 - Field 3461834954 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Description</source>
+          <target>Descrizione</target>
+          <note from="Developer" annotates="general" priority="2">FRA="Description"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Clause Eco-Participation TypeD - Field Description - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 333801096 - Field 3063280785 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Document Type</source>
+          <target>Tipo di documento</target>
+          <note from="Developer" annotates="general" priority="2">FRA="Type de document"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Clause Eco-Participation TypeD - Field Type Document - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 333801096 - Field 1695962284 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Eco-participation Type</source>
+          <target>Tipo di eco-partecipazione</target>
+          <note from="Developer" annotates="general" priority="2">FRA="Type éco-participation"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Clause Eco-Participation TypeD - Field Type Eco Participation - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3590221787 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Eco-Organisations</source>
+          <target>Eco-Organizzazioni</target>
+          <note from="Developer" annotates="general" priority="2">FRA="Eco-Organisation"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Eco Organizations - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3590221787 - Field 3004954119 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Code</source>
+          <target>Codice</target>
+          <note from="Developer" annotates="general" priority="2">FRA="Code"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Eco Organizations - Field Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3590221787 - Field 3461834954 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Description</source>
+          <target>Descrizione</target>
+          <note from="Developer" annotates="general" priority="2">FRA="Description"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Eco Organizations - Field Description - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2584200226 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Eco-participation codes</source>
+          <target>Codici di eco-partecipazione</target>
+          <note from="Developer" annotates="general" priority="2">FRA="Codes eco-participation"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EcoParticipation Codes - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2584200226 - Field 3004954119 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Code</source>
+          <target>Codice</target>
+          <note from="Developer" annotates="general" priority="2">FRA="Code"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EcoParticipation Codes - Field Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2584200226 - Field 3461834954 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Description</source>
+          <target>Descrizione</target>
+          <note from="Developer" annotates="general" priority="2">FRA="Description"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EcoParticipation Codes - Field Description - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2584200226 - Field 1596986089 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Eco-Organization</source>
+          <target>Eco-Organizzazione</target>
+          <note from="Developer" annotates="general" priority="2">FRA="Eco-organisme"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EcoParticipation Codes - Field Eco-Organization - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2584200226 - Field 633051610 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Family</source>
+          <target>Famiglia</target>
+          <note from="Developer" annotates="general" priority="2">FRA="Famille"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EcoParticipation Codes - Field Family - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2584200226 - Field 2107826427 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Product accounting group code</source>
+          <target>Codice del gruppo contabile del prodotto</target>
+          <note from="Developer" annotates="general" priority="2">FRA="Code groupes compta. produit"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EcoParticipation Codes - Field Product Posting Group Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2584200226 - Field 1139653482 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>TEST</source>
+          <target>TEST</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EcoParticipation Codes - Field TEST - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2584200226 - Field 1878130204 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Type</source>
+          <target>Tipo</target>
+          <note from="Developer" annotates="general" priority="2">FRA="Type"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EcoParticipation Codes - Field Type - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1459663684 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Familles eco-participation</source>
+          <target>Famiglie eco-partecipazione</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EcoParticipation Families - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1459663684 - Field 3004954119 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Code</source>
+          <target>Codice</target>
+          <note from="Developer" annotates="general" priority="2">FRA="Code"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EcoParticipation Families - Field Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1459663684 - Field 3461834954 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Description</source>
+          <target>Descrizione</target>
+          <note from="Developer" annotates="general" priority="2">FRA="Description"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EcoParticipation Families - Field Description - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1459663684 - Field 2440861496 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Eco tax type</source>
+          <target>Tipo di tassa ecologica</target>
+          <note from="Developer" annotates="general" priority="2">FRA="Type eco taxe"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EcoParticipation Families - Field Eco Tax Type - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3838883207 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Eco-participation article link</source>
+          <target>Link all'articolo sulla eco-partecipazione</target>
+          <note from="Developer" annotates="general" priority="2">FRA="Eco-participation lien article"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EcoParticipation Item Link - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3838883207 - Field 4150264023 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Eco-participation code</source>
+          <target>Codice di eco-partecipazione</target>
+          <note from="Developer" annotates="general" priority="2">FRA="Code eco-participation"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EcoParticipation Item Link - Field EcoParticipation Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3838883207 - Field 937751308 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Eco-participation type</source>
+          <target>Tipo di eco-partecipazione</target>
+          <note from="Developer" annotates="general" priority="2">FRA="Type eco-participation"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EcoParticipation Item Link - Field EcoParticipation Type - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3838883207 - Field 568743302 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Item No.</source>
+          <target>Articolo N.</target>
+          <note from="Developer" annotates="general" priority="2">FRA="N° article"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EcoParticipation Item Link - Field Item No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3838883207 - Field 2107826427 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Product accounting group code</source>
+          <target>Codice del gruppo contabile del prodotto</target>
+          <note from="Developer" annotates="general" priority="2">FRA="Code groupes compta. produit"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EcoParticipation Item Link - Field Product Posting Group Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3838883207 - Field 1710513797 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Unit coefficient</source>
+          <target>Coefficiente unitario</target>
+          <note from="Developer" annotates="general" priority="2">FRA="Coefficient unité"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EcoParticipation Item Link - Field Unit Coefficient - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3859708626 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Eco-participation lien ligne</source>
+          <target>Eco-partecipazione online</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EcoParticipation Line Link - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3859708626 - Field 4247437253 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Amount HT</source>
+          <target>Importo al netto</target>
+          <note from="Developer" annotates="general" priority="2">FRA="Montant HT"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EcoParticipation Line Link - Field Amount Excl. VAT - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3859708626 - Field 3543129988 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Locked</source>
+          <target>Bloccato</target>
+          <note from="Developer" annotates="general" priority="2">FRA="Verrouillé"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EcoParticipation Line Link - Field Blocked - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3859708626 - Field 2640285143 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Coefficient</source>
+          <target>Coefficiente</target>
+          <note from="Developer" annotates="general" priority="2">FRA="Coefficient"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EcoParticipation Line Link - Field Coefficient - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3859708626 - Field 486908828 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Document NO.</source>
+          <target>Documento N.</target>
+          <note from="Developer" annotates="general" priority="2">FRA="N° document"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EcoParticipation Line Link - Field Document No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3859708626 - Field 2363328873 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Document type</source>
+          <target>Tipo di documento</target>
+          <note from="Developer" annotates="general" priority="2">FRA="Type document"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EcoParticipation Line Link - Field Document Type - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3859708626 - Field 4150264023 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Eco-participation code</source>
+          <target>Codice di eco-partecipazione</target>
+          <note from="Developer" annotates="general" priority="2">FRA="Code eco-participation"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EcoParticipation Line Link - Field EcoParticipation Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3859708626 - Field 568743302 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Item NO.</source>
+          <target>Articolo N.</target>
+          <note from="Developer" annotates="general" priority="2">FRA="N° article"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EcoParticipation Line Link - Field Item No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3859708626 - Field 3320823955 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Line N°</source>
+          <target>Linea N°</target>
+          <note from="Developer" annotates="general" priority="2">FRA="N° ligne"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EcoParticipation Line Link - Field Line No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3859708626 - Field 2107826427 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Product accounting group code</source>
+          <target>Codice del gruppo contabile del prodotto</target>
+          <note from="Developer" annotates="general" priority="2">FRA="Code groupes compta. produit"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EcoParticipation Line Link - Field Product Posting Group Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3859708626 - Field 2704404533 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Quantity</source>
+          <target>Quantità</target>
+          <note from="Developer" annotates="general" priority="2">FRA="Quantité"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EcoParticipation Line Link - Field Quantity - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3859708626 - Field 2385270358 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Unit</source>
+          <target>Unità</target>
+          <note from="Developer" annotates="general" priority="2">FRA="Unité"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EcoParticipation Line Link - Field Unit of Measure Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3859708626 - Field 2937233469 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Unit price</source>
+          <target>Prezzo unitario</target>
+          <note from="Developer" annotates="general" priority="2">FRA="Prix unitaire"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EcoParticipation Line Link - Field Unit Price - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3859708626 - Field 236064653 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>VAT Product Group</source>
+          <target>Gruppo di prodotti IVA</target>
+          <note from="Developer" annotates="general" priority="2">FRA="Groupe TVA Produit"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EcoParticipation Line Link - Field VAT Prod. Posting Group - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2410849729 - Field 3004954119 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Group code for eco-participation product account</source>
+          <target>Codice gruppo per conto prodotto eco-partecipazione</target>
+          <note from="Developer" annotates="general" priority="2">FRA="Code groupe compta produit éco-participation"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EcoParticipation Posting Group - Field Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2410849729 - Field 3461834954 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Description</source>
+          <target>Descrizione</target>
+          <note from="Developer" annotates="general" priority="2">FRA="Description"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EcoParticipation Posting Group - Field Description - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2410849729 - Field 3589825702 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Purchase account</source>
+          <target>Account di acquisto</target>
+          <note from="Developer" annotates="general" priority="2">FRA="Compte d'achat"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EcoParticipation Posting Group - Field Purchase Account - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2410849729 - Field 4091337003 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Sales account</source>
+          <target>Conto vendite</target>
+          <note from="Developer" annotates="general" priority="2">FRA="Compte de vente"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EcoParticipation Posting Group - Field Sales Account - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2039489971 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Eco-participation scales</source>
+          <target>Scale di eco-partecipazione</target>
+          <note from="Developer" annotates="general" priority="2">FRA="Barèmes eco-participation"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EcoParticipation Rates - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2039489971 - Field 3461834954 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Description</source>
+          <target>Descrizione</target>
+          <note from="Developer" annotates="general" priority="2">FRA="Description"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EcoParticipation Rates - Field Description - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2039489971 - Field 4150264023 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Eco-participation code</source>
+          <target>Codice di eco-partecipazione</target>
+          <note from="Developer" annotates="general" priority="2">FRA="Code eco-participation"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EcoParticipation Rates - Field EcoParticipation Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2039489971 - Field 474480784 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Start date</source>
+          <target>Data di inizio</target>
+          <note from="Developer" annotates="general" priority="2">FRA="Date début"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EcoParticipation Rates - Field Start Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2039489971 - Field 2385270358 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Unité</source>
+          <target>Unità</target>
+          <note from="Developer" annotates="general" priority="2">FRA="Unit"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EcoParticipation Rates - Field Unit of Measure Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2039489971 - Field 1817114944 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Unit price HT</source>
+          <target>Prezzo unitario escl. IVA</target>
+          <note from="Developer" annotates="general" priority="2">FRA="Prix unitaire HT"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EcoParticipation Rates - Field Unit Price Excl. VAT - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2750278317 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Eco-participation types</source>
+          <target>Tipi di eco-partecipazione</target>
+          <note from="Developer" annotates="general" priority="2">FRA="Types eco-participation"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EcoParticipation Types - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2750278317 - Field 3004954119 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Code</source>
+          <target>Codice</target>
+          <note from="Developer" annotates="general" priority="2">FRA="Code"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EcoParticipation Types - Field Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2750278317 - Field 3461834954 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Description</source>
+          <target>Descrizione</target>
+          <note from="Developer" annotates="general" priority="2">FRA="Description"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EcoParticipation Types - Field Description - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3579842798 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Eco-Participation Clause</source>
+          <target>Clausola di Eco-Partecipazione</target>
+          <note from="Developer" annotates="general" priority="2">FRA="Clauses Eco-participation"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page CEco-Participation Card - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 320759496 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Eco-Participation Clauses</source>
+          <target>Clausole di Eco-Partecipazione</target>
+          <note from="Developer" annotates="general" priority="2">FRA="Clauses Eco-participation"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page CEco-Participation List - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1500205572 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Eco-Participation Clause Translation</source>
+          <target>Traduzione della Clausola di Eco-Partecipazione</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page CEco-Participation Trans Card - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 620921218 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Eco-Participation Clause Translations</source>
+          <target>Traduzioni della Clausola di Eco-Partecipazione</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page CEco-Participation Trans List - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 620921218 - Action 4137051400 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>New</source>
+          <target>Nuovo</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page CEco-Participation Trans List - Action New - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1950978697 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Eco-Participation Clause per Document Type</source>
+          <target>Clausola di Eco-Partecipazione per Tipo di Documento</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page CEcoParticipation TypeDoc Card - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1006443099 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Eco-Participation Clauses per Document Type</source>
+          <target>Clausole di Eco-Partecipazione per Tipo di Documento</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page CEcoParticipation TypeDoc List - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1006443099 - Action 4137051400 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>New</source>
+          <target>Nuovo</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page CEcoParticipation TypeDoc List - Action New - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1552137841 - Control 520118305 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1673401186">
+          <source>Total éco-participation</source>
+          <target>Partecipazione ecologica totale</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension SalesOrderExt - Control Total Eco-Participation - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 2926522096 - Field 2240651535 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 3059602325">
+          <source>Eco-Participation</source>
+          <target>Eco-Partecipazione</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension SalesCrMemoLineExt - Field Eco-Participation - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 795672338 - Field 520118305 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 1192395785">
+          <source>Total eco-participation</source>
+          <target>Partecipazione ecologica totale</target>
+          <note from="Developer" annotates="general" priority="2">FRA="Total éco-participation"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension SalesHeaderExt - Field Total Eco-Participation - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 76525642 - Field 2240651535 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 2079186865">
+          <source>Eco-Participation</source>
+          <target>Eco-Partecipazione</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension SalesInvoiceLineExt - Field Eco-Participation - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 1674156279 - Field 2240651535 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 2903552224">
+          <source>Eco-Participation</source>
+          <target>Eco-Partecipazione</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension SalesLineArchiveExt - Field Eco-Participation - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 3461155121 - Field 3543129988 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 2574427010">
+          <source>Locked</source>
+          <target>Bloccato</target>
+          <note from="Developer" annotates="general" priority="2">FRA="Verrouillé"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension SalesLineExt - Field Blocked - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 1814909561 - Field 2240651535 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 1114148978">
+          <source>Eco-Participation</source>
+          <target>Eco-Partecipazione</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension SalesShipmentLineExt - Field Eco-Participation - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1882534233 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Eco Participation Document Type</source>
+          <target>Tipo di Documento di Partecipazione Eco</target>
+          <note from="Developer" annotates="general" priority="2">FRA="Type de document éco-participation"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Eco Participation Document Type - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1882534233 - EnumValue 387971303 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Purchase Order</source>
+          <target>Ordine di Acquisto</target>
+          <note from="Developer" annotates="general" priority="2">FRA="Commande d'achat"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Eco Participation Document Type - EnumValue Purchase Order - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1882534233 - EnumValue 3321822267 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Purchase Quote</source>
+          <target>Preventivo di acquisto</target>
+          <note from="Developer" annotates="general" priority="2">FRA="Devis"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Eco Participation Document Type - EnumValue Purchase Quote - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1882534233 - EnumValue 1708100201 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Sales Credit Memo</source>
+          <target>Nota di accredito di vendita</target>
+          <note from="Developer" annotates="general" priority="2">FRA="Avoir"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Eco Participation Document Type - EnumValue Sales Credit Memo - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1882534233 - EnumValue 4034894651 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Sales Invoice</source>
+          <target>Fattura di vendita</target>
+          <note from="Developer" annotates="general" priority="2">FRA="Facture de vente"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Eco Participation Document Type - EnumValue Sales Invoice - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1882534233 - EnumValue 1673401186 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Sales Order</source>
+          <target>Ordine di vendita</target>
+          <note from="Developer" annotates="general" priority="2">FRA="Commande de vente"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Eco Participation Document Type - EnumValue Sales Order - Property Caption</note>
+        </trans-unit>
+      </group>
+    </body>
+  </file>
+</xliff>

@@ -1,4 +1,4 @@
-tableextension 50114 SalesLineArchiveExt extends "Sales Line Archive"
+tableextension 50214 SalesLineArchiveExt extends "Sales Line Archive"
 {
     fields
     {

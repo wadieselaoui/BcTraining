@@ -1,4 +1,4 @@
-tableextension 50101 SalesHeaderExt extends "Sales Header"
+tableextension 50201 SalesHeaderExt extends "Sales Header"
 {
     fields
     {

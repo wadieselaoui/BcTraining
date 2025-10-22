@@ -1,4 +1,4 @@
-table 50157 "EcoParticipation Posting Group"
+table 50260 "EcoParticipation Posting Group"
 {
 
     fields
