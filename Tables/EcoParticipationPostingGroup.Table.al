@@ -5,7 +5,7 @@ table 50260 "EcoParticipation Posting Group"
     {
         field(50150; Code; Code[20])
         {
-            Caption = 'Group code for eco-participation product account', Comment = 'FRA="Code groupe compta produit éco-participation"';
+            Caption = 'Group code for eco-participation product account', comment = 'FRA="Code groupe compta produit éco-participation"';
         }
         field(50151; Description; Text[100])
         {

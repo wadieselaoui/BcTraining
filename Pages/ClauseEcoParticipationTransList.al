@@ -2,7 +2,7 @@ page 50224 "CEco-Participation Trans List"
 {
     PageType = List;
     SourceTable = "Clause Eco-Participation Trans";
-    Caption = 'Eco-Participation Clause Translations', Comment = 'FRA="Traduction de la clause Eco-participation"';
+    Caption = 'Eco-Participation Clause Translations', comment = 'FRA="Traduction de la clause Eco-participation"';
     UsageCategory = Lists; // Obligatoire pour apparaître dans la recherche
     ApplicationArea = All;
 

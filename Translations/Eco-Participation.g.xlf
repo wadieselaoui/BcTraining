@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:oasis:names:tc:xliff:document:1.2 xliff-core-1.2-transitional.xsd">
-  <file datatype="xml" source-language="en-US" target-language="en-US" original="EcoParticipation">
+  <file datatype="xml" source-language="en-US" target-language="en-US" original="Eco-Participation">
     <body>
       <group id="body">
         <trans-unit id="Table 2809710132 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
@@ -320,22 +320,47 @@
         </trans-unit>
         <trans-unit id="Page 3579842798 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Eco-Participation Clause</source>
-          <note from="Developer" annotates="general" priority="2">FRA="Clauses Eco-participation"</note>
+          <note from="Developer" annotates="general" priority="2">FRA="Fiche Clause Eco-participation"</note>
           <note from="Xliff Generator" annotates="general" priority="3">Page CEco-Participation Card - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3579842798 - Control 3004954119 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Eco-participation Code field.</source>
+          <note from="Developer" annotates="general" priority="2">FRA="Code éco-participation"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page CEco-Participation Card - Control Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3579842798 - Control 3461834954 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Description field.</source>
+          <note from="Developer" annotates="general" priority="2">FRA="Description"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page CEco-Participation Card - Control Description - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3579842798 - Control 723526737 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Line Description field.</source>
+          <note from="Developer" annotates="general" priority="2">FRA="Description de ligne de document"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page CEco-Participation Card - Control Description Line Document - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3579842798 - Control 1695962284 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Eco-participation Type field.</source>
+          <note from="Developer" annotates="general" priority="2">FRA="Type éco-participation"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page CEco-Participation Card - Control Type Eco Participation - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="Page 320759496 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Eco-Participation Clauses</source>
-          <note from="Developer" annotates="general" priority="2">FRA="Clauses Eco-participation"</note>
+          <note from="Developer" annotates="general" priority="2">FRA="Clauses éco-participation"</note>
           <note from="Xliff Generator" annotates="general" priority="3">Page CEco-Participation List - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 320759496 - Action 4137051400 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>New</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page CEco-Participation List - Action New - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 1500205572 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Eco-Participation Clause Translation</source>
-          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Developer" annotates="general" priority="2">FRA="Traduction de la clause Eco-participation"</note>
           <note from="Xliff Generator" annotates="general" priority="3">Page CEco-Participation Trans Card - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 620921218 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Eco-Participation Clause Translations</source>
-          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Developer" annotates="general" priority="2">FRA="Traduction de la clause Eco-participation"</note>
           <note from="Xliff Generator" annotates="general" priority="3">Page CEco-Participation Trans List - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 620921218 - Action 4137051400 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
@@ -345,18 +370,158 @@
         </trans-unit>
         <trans-unit id="Page 1950978697 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Eco-Participation Clause per Document Type</source>
-          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Developer" annotates="general" priority="2">FRA="Clauses Eco-participation par type de document"</note>
           <note from="Xliff Generator" annotates="general" priority="3">Page CEcoParticipation TypeDoc Card - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 1006443099 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Eco-Participation Clauses per Document Type</source>
-          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Developer" annotates="general" priority="2">FRA="Clauses Eco-participation par type de document"</note>
           <note from="Xliff Generator" annotates="general" priority="3">Page CEcoParticipation TypeDoc List - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 1006443099 - Action 4137051400 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>New</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page CEcoParticipation TypeDoc List - Action New - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1558883375 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Eco-Organization</source>
+          <note from="Developer" annotates="general" priority="2">FRA="Fiche éco-organisation"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Eco Organizations Card - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3783154885 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Eco-Organizations</source>
+          <note from="Developer" annotates="general" priority="2">FRA="Liste des éco-organisations"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Eco Organizations List - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3783154885 - Action 4137051400 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>New</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Eco Organizations List - Action New - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 4059321777 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Eco-Participation Code</source>
+          <note from="Developer" annotates="general" priority="2">FRA="Fiche code éco-participation"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Eco-Participation Codes Card - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2476804707 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Eco-Participation Codes</source>
+          <note from="Developer" annotates="general" priority="2">FRA="Codes eco-participation"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Eco-Participation Codes List - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2476804707 - Action 4137051400 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>New</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Eco-Participation Codes List - Action New - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 4287658406 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Eco-Participation Type</source>
+          <note from="Developer" annotates="general" priority="2">FRA="Fiche type éco-participation"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Eco-Participation Types Card - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1116851712 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Eco-Participation Types</source>
+          <note from="Developer" annotates="general" priority="2">FRA="Liste des types éco-participation"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Eco-Participation Types List - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1116851712 - Action 4137051400 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>New</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Eco-Participation Types List - Action New - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1560910064 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Eco-participation family</source>
+          <note from="Developer" annotates="general" priority="2">FRA="Fiche famille éco-participation"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EcoParticipation Families Card - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1560910064 - Control 2445482498 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>General</source>
+          <note from="Developer" annotates="general" priority="2">FRA="Général"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EcoParticipation Families Card - Control General - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2309638614 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Eco-participation families</source>
+          <note from="Developer" annotates="general" priority="2">FRA="Familles éco-participation"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EcoParticipation Families List - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2309638614 - Action 3572635251 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Edit Family</source>
+          <note from="Developer" annotates="general" priority="2">FRA="Modifier famille"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EcoParticipation Families List - Action ViewCard - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3973863427 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Eco-participation item link</source>
+          <note from="Developer" annotates="general" priority="2">FRA="Lien article éco-participation"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EcoParticipation ItemLink Card - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3973863427 - Control 2445482498 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>General</source>
+          <note from="Developer" annotates="general" priority="2">FRA="Général"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EcoParticipation ItemLink Card - Control General - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2422830897 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Eco-participation item links</source>
+          <note from="Developer" annotates="general" priority="2">FRA="Liens articles éco-participation"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EcoParticipation ItemLink List - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2422830897 - Action 3572635251 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Edit Link</source>
+          <note from="Developer" annotates="general" priority="2">FRA="Modifier lien"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EcoParticipation ItemLink List - Action ViewCard - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3120728126 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Eco-participation line link</source>
+          <note from="Developer" annotates="general" priority="2">FRA="Lien ligne éco-participation"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EcoParticipation LineLink Card - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3120728126 - Control 2445482498 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>General</source>
+          <note from="Developer" annotates="general" priority="2">FRA="Général"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EcoParticipation LineLink Card - Control General - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 936168504 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Eco-participation line links</source>
+          <note from="Developer" annotates="general" priority="2">FRA="Liens lignes éco-participation"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EcoParticipation LineLink List - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 936168504 - Action 3572635251 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Edit Line</source>
+          <note from="Developer" annotates="general" priority="2">FRA="Modifier ligne"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EcoParticipation LineLink List - Action ViewCard - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2763689767 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Eco-participation scales</source>
+          <note from="Developer" annotates="general" priority="2">FRA="Barèmes éco-participation"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EcoParticipation Rates Card - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2763689767 - Control 2445482498 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>General</source>
+          <note from="Developer" annotates="general" priority="2">FRA="Général"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EcoParticipation Rates Card - Control General - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2763689767 - Action 3862845261 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Actions</source>
+          <note from="Developer" annotates="general" priority="2">FRA="Actions"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EcoParticipation Rates Card - Action Processing - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2763689767 - Action 989939050 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>View All</source>
+          <note from="Developer" annotates="general" priority="2">FRA="Afficher tout"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EcoParticipation Rates Card - Action OpenList - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 4158232157 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Eco-participation scales</source>
+          <note from="Developer" annotates="general" priority="2">FRA="Barèmes éco-participation"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EcoParticipation Rates List - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 4158232157 - Action 3572635251 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Edit Rate</source>
+          <note from="Developer" annotates="general" priority="2">FRA="Modifier barème"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EcoParticipation Rates List - Action ViewCard - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1552137841 - Control 520118305 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1673401186">
+          <source>Specifies the value of the Total éco-participation field.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension SalesOrderExt - Control Total Eco-Participation - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="PageExtension 1552137841 - Control 520118305 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1673401186">
           <source>Total éco-participation</source>
@@ -383,6 +548,11 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">TableExtension SalesLineArchiveExt - Field Eco-Participation - Property Caption</note>
         </trans-unit>
+        <trans-unit id="TableExtension 3461155121 - NamedType 1162544269" size-unit="char" translate="yes" xml:space="preserve" al-object-target="TableExtension 3461155121">
+          <source>This eco-participation line is locked and cannot be modified manually.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension SalesLineExt - NamedType Lbl001</note>
+        </trans-unit>
         <trans-unit id="TableExtension 3461155121 - Field 3543129988 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 2574427010">
           <source>Locked</source>
           <note from="Developer" annotates="general" priority="2">FRA="Verrouillé"</note>
@@ -393,35 +563,35 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">TableExtension SalesShipmentLineExt - Field Eco-Participation - Property Caption</note>
         </trans-unit>
-        <trans-unit id="Enum 1882534233 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+        <trans-unit id="Enum 2479377033 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Eco Participation Document Type</source>
           <note from="Developer" annotates="general" priority="2">FRA="Type de document éco-participation"</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Enum Eco Participation Document Type - Property Caption</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Eco Participation DocumentType - Property Caption</note>
         </trans-unit>
-        <trans-unit id="Enum 1882534233 - EnumValue 387971303 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+        <trans-unit id="Enum 2479377033 - EnumValue 387971303 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Purchase Order</source>
-          <note from="Developer" annotates="general" priority="2">FRA="Commande d'achat"</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Enum Eco Participation Document Type - EnumValue Purchase Order - Property Caption</note>
+          <note from="Developer" annotates="general" priority="2">FRA="Commande Achat"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Eco Participation DocumentType - EnumValue Purchase Order - Property Caption</note>
         </trans-unit>
-        <trans-unit id="Enum 1882534233 - EnumValue 3321822267 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+        <trans-unit id="Enum 2479377033 - EnumValue 3321822267 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Purchase Quote</source>
           <note from="Developer" annotates="general" priority="2">FRA="Devis"</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Enum Eco Participation Document Type - EnumValue Purchase Quote - Property Caption</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Eco Participation DocumentType - EnumValue Purchase Quote - Property Caption</note>
         </trans-unit>
-        <trans-unit id="Enum 1882534233 - EnumValue 1708100201 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+        <trans-unit id="Enum 2479377033 - EnumValue 1708100201 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Sales Credit Memo</source>
           <note from="Developer" annotates="general" priority="2">FRA="Avoir"</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Enum Eco Participation Document Type - EnumValue Sales Credit Memo - Property Caption</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Eco Participation DocumentType - EnumValue Sales Credit Memo - Property Caption</note>
         </trans-unit>
-        <trans-unit id="Enum 1882534233 - EnumValue 4034894651 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+        <trans-unit id="Enum 2479377033 - EnumValue 4034894651 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Sales Invoice</source>
           <note from="Developer" annotates="general" priority="2">FRA="Facture de vente"</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Enum Eco Participation Document Type - EnumValue Sales Invoice - Property Caption</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Eco Participation DocumentType - EnumValue Sales Invoice - Property Caption</note>
         </trans-unit>
-        <trans-unit id="Enum 1882534233 - EnumValue 1673401186 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+        <trans-unit id="Enum 2479377033 - EnumValue 1673401186 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Sales Order</source>
           <note from="Developer" annotates="general" priority="2">FRA="Commande de vente"</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Enum Eco Participation Document Type - EnumValue Sales Order - Property Caption</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Eco Participation DocumentType - EnumValue Sales Order - Property Caption</note>
         </trans-unit>
       </group>
     </body>

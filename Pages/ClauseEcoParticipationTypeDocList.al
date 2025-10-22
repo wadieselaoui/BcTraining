@@ -2,7 +2,7 @@ page 50222 "CEcoParticipation TypeDoc List"
 {
     PageType = List;
     SourceTable = "Clause Eco-Participation TypeD";
-    Caption = 'Eco-Participation Clauses per Document Type', Comment = 'FRA="Clauses Eco-participation par type de document"';
+    Caption = 'Eco-Participation Clauses per Document Type', comment = 'FRA="Clauses Eco-participation par type de document"';
     UsageCategory = Lists; // Obligatoire pour apparaître dans la recherche
     ApplicationArea = All;
 

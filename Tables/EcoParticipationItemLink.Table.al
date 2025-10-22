@@ -1,6 +1,6 @@
 table 50205 "EcoParticipation Item Link"
 {
-    Caption = 'Eco-participation article link', Comment = 'FRA="Eco-participation lien article"';
+    Caption = 'Eco-participation article link', comment = 'FRA="Eco-participation lien article"';
 
     fields
     {

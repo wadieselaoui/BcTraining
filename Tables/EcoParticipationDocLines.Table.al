@@ -4,7 +4,7 @@ table 50206 "EcoParticipation Line Link"
 
     fields
     {
-        field(1; "Document Type"; Enum "Eco Participation Document Type")
+        field(1; "Document Type"; Enum "Eco Participation DocumentType")
         {
             Caption = 'Document type', Comment = 'FRA="Type document"';
         }

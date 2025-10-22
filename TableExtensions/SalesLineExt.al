@@ -25,11 +25,15 @@ tableextension 50200 SalesLineExt extends "Sales Line"
     begin
         SalesHeader.Get(Rec."Document Type", Rec."Document No.");
         EcoMgt.UpdateTotalEcoParticipation(SalesHeader);
+        EcoMgt.RemoveEcoParticipationLines(Rec);
     end;
 
     trigger OnBeforeModify()
     begin
         if Rec.Blocked then
-            Error('Cette ligne d’éco-participation est verrouillée et ne peut pas être modifiée manuellement.');
+            Error(Lbl001);
     end;
+
+    Var
+        Lbl001: label 'This eco-participation line is locked and cannot be modified manually.';
 }

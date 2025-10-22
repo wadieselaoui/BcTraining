@@ -2,7 +2,7 @@ page 50225 "CEco-Participation Trans Card"
 {
     PageType = Card;
     SourceTable = "Clause Eco-Participation Trans";
-    Caption = 'Eco-Participation Clause Translation', Comment = 'FRA="Traduction de la clause Eco-participation"';
+    Caption = 'Eco-Participation Clause Translation', comment = 'FRA="Traduction de la clause Eco-participation"';
     UsageCategory = Administration; // Ajouté pour que la page soit accessible dans la recherche
     ApplicationArea = All;
 

@@ -1,6 +1,6 @@
 table 50203 "EcoParticipation Types"
 {
-    Caption = 'Eco-participation types', Comment = 'FRA="Types eco-participation"';
+    Caption = 'Eco-participation types', comment = 'FRA="Types eco-participation"';
 
     fields
     {

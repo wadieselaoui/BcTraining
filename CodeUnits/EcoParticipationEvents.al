@@ -5,7 +5,7 @@ codeunit 50221 "EcoParticipation Subscriptions"
     var
         EcoParticipationMgt: Codeunit "EcoParticipation Mgt";
     begin
-        Message('Event déclenché pour article %1', SalesLine."No.");
+        // Message('Event déclenché pour article %1', SalesLine."No.");
         if SalesLine.Type = SalesLine.Type::Item then
             EcoParticipationMgt.AddEcoParticipationLines(SalesLine);
     end;

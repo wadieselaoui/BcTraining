@@ -10,7 +10,7 @@ table 50202 "Clause Eco-Participation Trans"
             TableRelation = "Clause Eco-Participation".Code;
         }
 
-        field(2; "Type Document"; Enum "Eco Participation Document Type")
+        field(2; "Type Document"; Enum "Eco Participation DocumentType")
         {
             Caption = 'Document Type', Comment = 'FRA="Type de document"';
         }

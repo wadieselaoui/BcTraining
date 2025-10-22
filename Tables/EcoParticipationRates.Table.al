@@ -1,6 +1,6 @@
 table 50212 "EcoParticipation Rates"
 {
-    Caption = 'Eco-participation scales', Comment = 'FRA="Barèmes eco-participation"';
+    Caption = 'Eco-participation scales', comment = 'FRA="Barèmes eco-participation"';
 
     fields
     {

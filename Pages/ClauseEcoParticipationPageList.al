@@ -2,9 +2,9 @@ page 50220 "CEco-Participation List"
 {
     PageType = List;
     SourceTable = "Clause Eco-Participation";
-    Caption = 'Eco-Participation Clauses', Comment = 'FRA="Clauses éco-participation"';
-    UsageCategory = Lists;                     // ✅ Obligatoire pour la recherche
-    ApplicationArea = All;                     // ✅ Recommandé pour l'accessibilité
+    Caption = 'Eco-Participation Clauses', comment = 'FRA="Clauses éco-participation"';
+    UsageCategory = Lists;
+    ApplicationArea = All;
 
     layout
     {
@@ -40,7 +40,7 @@ page 50220 "CEco-Participation List"
             {
                 ApplicationArea = All;
                 Caption = 'New';
-                RunObject = page "CEco-Participation Card"; 
+                RunObject = page "CEco-Participation Card";
             }
         }
     }

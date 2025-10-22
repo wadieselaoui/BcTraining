@@ -8,7 +8,6 @@ codeunit 50234 "EcoParticipation Mgt"
         SalesHeader: Record "Sales Header";
     begin
         EcoParticipationItemLink.SetRange("Item No.", SalesLine."No.");
-
         if EcoParticipationItemLink.FindSet() then begin
             NextLineNo := SalesLine."Line No.";
 
@@ -40,11 +39,9 @@ codeunit 50234 "EcoParticipation Mgt"
     var
         xSalesLine: Record "Sales Line";
     begin
-        xSalesLine.SetRange("Document No.", xSalesLine."Document No.");
-        xSalesLine.SetRange("Document Type", xSalesLine."Document Type");
+        xSalesLine.SetRange("Document No.", SalesLine."Document No.");
+        xSalesLine.SetRange("Document Type", SalesLine."Document Type");
         xSalesLine.SetFilter("Blocked", 'TRUE');
-
-
         if xSalesLine.FindSet() then
             repeat
                 xSalesLine.Delete();
@@ -78,7 +75,7 @@ codeunit 50234 "EcoParticipation Mgt"
 
         if EcoParticipationItemLink.FindFirst() then begin
             EcoParticipationLineLink."EcoParticipation Code" := EcoParticipationItemLink."EcoParticipation Code";
-
+            ///////////////////////////////////// // EcoParticipationLineLink.Validate("EcoParticipation Code", EcoParticipationItemLink."EcoParticipation Code");
             EcoParticipationLineLink."Coefficient" := EcoParticipationItemLink."Unit Coefficient";
 
             EcoParticipationRates.SetRange("EcoParticipation Code", EcoParticipationLineLink."EcoParticipation Code");
@@ -104,6 +101,7 @@ codeunit 50234 "EcoParticipation Mgt"
 
         if ItemUnitOfMeasure.FindFirst() then
             QtyPerUnit := EcoParticipationLineLink.Quantity * ItemUnitOfMeasure."Qty. per Unit of Measure"
+
         else
             QtyPerUnit := EcoParticipationLineLink.Quantity;
 

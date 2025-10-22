@@ -10,7 +10,7 @@ table 50207 "Clause Eco-Participation TypeD"
             TableRelation = "Clause Eco-Participation".Code WHERE("Type Eco Participation" = FIELD("Type Eco Participation"));
         }
 
-        field(2; "Type Document"; Enum "Eco Participation Document Type")
+        field(2; "Type Document"; Enum "Eco Participation DocumentType")
         {
             Caption = 'Document Type', Comment = 'FRA="Type de document"';
         }

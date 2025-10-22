@@ -9,7 +9,7 @@ pageextension 50212 SalesOrderExt extends "Sales Order"
                 ApplicationArea = All;
                 Caption = 'Total éco-participation';
                 Editable = false;
-                // ToolTip = '';
+                ToolTip = 'Specifies the value of the Total éco-participation field.';
 
 
             }

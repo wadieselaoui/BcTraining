@@ -1,11 +1,11 @@
-enum 50200 "Eco Participation Document Type"
+enum 50200 "Eco Participation DocumentType"
 {
     Extensible = true;
     Caption = 'Eco Participation Document Type', Comment = 'FRA="Type de document éco-participation"';
 
     value(0; "Purchase Order")
     {
-        Caption = 'Purchase Order', Comment = 'FRA="Commande d''achat"';
+        Caption = 'Purchase Order', Comment = 'FRA="Commande Achat"';
     }
     value(1; "Purchase Quote")
     {

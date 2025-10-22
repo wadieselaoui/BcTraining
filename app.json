@@ -3,15 +3,8 @@
   "name": "Eco-Participation",
   "publisher": "Default Publisher",
   "version": "1.0.0.0",
-  "brief": "",
-  "description": "",
-  "privacyStatement": "",
-  "EULA": "",
-  "help": "",
-  "url": "",
-  "logo": "",
-  "dependencies": [],
-  "screenshots": [],
+  "brief": "Eco-participation management",
+  "description": "Extension for eco-participation rates and codes",
   "platform": "1.0.0.0",
   "application": "26.0.0.0",
   "idRanges": [
@@ -20,13 +13,18 @@
       "to": 50300
     }
   ],
+  "runtime": "15.0",
+  "features": [
+    "NoImplicitWith",
+    "TranslationFile"
+  ],
+  "supportedLocales": [
+    "en-US",
+    "fr-FR"
+  ],
   "resourceExposurePolicy": {
     "allowDebugging": true,
     "allowDownloadingSource": true,
     "includeSourceInSymbolFile": true
-  },
-  "runtime": "15.0",
-  "features": [
-    "NoImplicitWith"
-  ]
+  }
 }

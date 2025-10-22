@@ -2,8 +2,8 @@ page 50223 "CEcoParticipation TypeDoc Card"
 {
     PageType = Card;
     SourceTable = "Clause Eco-Participation TypeD";
-    Caption = 'Eco-Participation Clause per Document Type', Comment = 'FRA="Clauses Eco-participation par type de document"';
-    UsageCategory = Administration; // ✅ Rend la page visible dans la recherche
+    Caption = 'Eco-Participation Clause per Document Type', comment = 'FRA="Clauses Eco-participation par type de document"';
+    UsageCategory = Administration;
     ApplicationArea = All;
 
     layout
